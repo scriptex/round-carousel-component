@@ -1,7 +1,5 @@
 {
 	"compilerOptions": {
-		"alwaysStrict": true,
-		"allowSyntheticDefaultImports": true,
 		"allowJs": false,
 		"checkJs": false,
 		"declaration": true,
@@ -19,7 +17,6 @@
 		"noImplicitAny": true,
 		"noImplicitReturns": true,
 		"noImplicitThis": true,
-		"noStrictGenericChecks": false,
 		"noUnusedLocals": false,
 		"noUnusedParameters": false,
 		"outDir": "dist",

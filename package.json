@@ -40,12 +40,12 @@
 	"devDependencies": {
 		"autoprefixer": "10.7.1",
 		"parcel": "2.16.4",
-		"postcss": "8.5.34",
+		"postcss": "8.5.35",
 		"postcss-cli": "12.0.0",
-		"release-it": "21.2.0",
+		"release-it": "21.3.0",
 		"ts-loader": "10.0.0",
-		"typescript": "6.0.3",
-		"webpack": "5.113.0",
+		"typescript": "7.1.2",
+		"webpack": "5.114.3",
 		"webpack-cli": "7.3.3"
 	},
 	"peerDependencies": {
